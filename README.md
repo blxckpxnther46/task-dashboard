@@ -4,6 +4,13 @@ A modern, responsive task management dashboard built with React, Vite, and Tailw
 
 ---
 
+## Live Deployment 
+
+[View TaskDash](https://taskdashx.vercel.app/)  
+The app is live and deployed on Vercel.
+
+---
+
 ## Table of Contents
 
 - [Overview](#overview)
